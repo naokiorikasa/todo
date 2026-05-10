@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 class="title">TODO</h1>
+      <button class="theme-toggle" id="themeToggle" aria-label="テーマ切り替え">
+        <span class="theme-icon" id="themeIcon">🌙</span>
+      </button>
+    </header>
+
+    <div class="input-card">
+      <label class="checkbox-area" aria-hidden="true">
+        <div class="fake-checkbox"></div>
+      </label>
+      <input
+        type="text"
+        id="newTodoInput"
+        class="new-todo-input"
+        placeholder="新しいタスクを入力..."
+        autocomplete="off"
+        maxlength="200"
+      />
+    </div>
+
+    <div class="list-card" id="listCard">
+      <ul class="todo-list" id="todoList" aria-label="TODOリスト"></ul>
+
+      <div class="footer" id="footer">
+        <span class="count" id="count"></span>
+        <div class="filters" role="group" aria-label="フィルター">
+          <button class="filter-btn active" data-filter="all">すべて</button>
+          <button class="filter-btn" data-filter="active">未完了</button>
+          <button class="filter-btn" data-filter="completed">完了</button>
+        </div>
+        <button class="clear-btn" id="clearBtn">完了を削除</button>
+      </div>
+    </div>
+
+    <p class="hint">ダブルクリックで編集</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
